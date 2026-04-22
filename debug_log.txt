@@ -1,0 +1,55 @@
+Array
+(
+    [LSPHP_ProcessGroup] => on
+    [PATH] => /usr/local/bin:/bin:/usr/bin
+    [HTTP_ACCEPT] => */*
+    [HTTP_ACCEPT_ENCODING] => gzip, deflate, br, zstd
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,hi;q=0.8
+    [HTTP_COOKIE] => _ga=GA1.2.785578503.1739795461; remember_me=a59d61b08cc1fcf5bb914464d17d1de7e98025580a1419dc5fea4d4d44b90f46; _ga_9Q6H0QETRF=GS1.2.1740285816.9.1.1740285826.50.0.0; PHPSESSID=pve1jjvied4ifg2g8ejuos4g2k
+    [HTTP_HOST] => sayhet.com
+    [HTTP_REFERER] => https://sayhet.com/patient_view_doctors_schedule?id=10
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36
+    [HTTP_SEC_CH_UA_PLATFORM] => "Android"
+    [HTTP_SEC_CH_UA] => "Not(A:Brand";v="99", "Google Chrome";v="133", "Chromium";v="133"
+    [HTTP_SEC_CH_UA_MOBILE] => ?1
+    [HTTP_SEC_FETCH_SITE] => same-origin
+    [HTTP_SEC_FETCH_MODE] => cors
+    [HTTP_SEC_FETCH_DEST] => empty
+    [HTTP_PRIORITY] => u=1, i
+    [DOCUMENT_ROOT] => /home/u117244842/domains/sayhet.com/public_html
+    [REMOTE_ADDR] => 2409:40c2:11a1:cbe8:90d6:5736:2cc3:5709
+    [REMOTE_PORT] => 50209
+    [SERVER_ADDR] => 2a02:4780:11:1937:0:6fd:3aa:2
+    [SERVER_NAME] => sayhet.com
+    [SERVER_ADMIN] => 
+    [SERVER_PORT] => 443
+    [REQUEST_SCHEME] => https
+    [REQUEST_URI] => /book_appointment
+    [REDIRECT_URL] => /book_appointment
+    [REDIRECT_REQUEST_METHOD] => GET
+    [HTTPS] => on
+    [CRAWLER_USLEEP] => 1000
+    [CRAWLER_LOAD_LIMIT_ENFORCE] => 25
+    [H_PLATFORM] => Hostinger
+    [H_TYPE] => shared
+    [H_CANARY] => false
+    [H_STAGING] => false
+    [REDIRECT_STATUS] => 200
+    [X_SPDY] => HTTP3
+    [SSL_PROTOCOL] => QUIC
+    [SSL_CIPHER] => TLS_AES_128_GCM_SHA256
+    [SSL_CIPHER_USEKEYSIZE] => 128
+    [SSL_CIPHER_ALGKEYSIZE] => 128
+    [SCRIPT_FILENAME] => /home/u117244842/domains/sayhet.com/public_html/book_appointment.php
+    [QUERY_STRING] => 
+    [SCRIPT_URI] => https://sayhet.com/book_appointment
+    [SCRIPT_URL] => /book_appointment
+    [SCRIPT_NAME] => /book_appointment.php
+    [SERVER_PROTOCOL] => HTTP/1.1
+    [SERVER_SOFTWARE] => LiteSpeed
+    [REQUEST_METHOD] => GET
+    [X-LSCACHE] => on,crawler,esi,combine
+    [PHP_SELF] => /book_appointment.php
+    [REQUEST_TIME_FLOAT] => 1740398384.3459
+    [REQUEST_TIME] => 1740398384
+)
